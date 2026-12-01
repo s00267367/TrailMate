@@ -7,4 +7,5 @@
     <string name="journal">Journal</string>
     <string name="trail_details">Trail Details</string>
     <string name="trail_form">Trail Form</string>
+    <string name="back_button">back button</string>
 </resources>
