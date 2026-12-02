@@ -207,7 +207,7 @@ private fun TrailMateScaffold(
                 modifier = Modifier.weight(1f)
             ) {
                 composable(route = TrailMateScreen.Dashboard.name) {
-                    Text(text = stringResource(R.string.dashboard))
+                    Dashboard()
                 }
                 composable(route = TrailMateScreen.Journal.name) {
                     Text(text = stringResource(R.string.journal))
