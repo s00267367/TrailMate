@@ -64,6 +64,11 @@ fun Dashboard() {
             )
             RecentHike()
 
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Box( modifier = Modifier.fillMaxWidth().height(300.dp)){
+                Map()
+            }
         }
     }
 }
@@ -78,7 +83,9 @@ fun PlannedHike(){
             colors = CardDefaults.elevatedCardColors(
                 containerColor = MaterialTheme.colorScheme.secondaryContainer
             ),
-            modifier = Modifier.fillMaxWidth().padding(bottom = 27.5.dp)
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(bottom = 27.5.dp)
         ) {
             // Padding goes INSIDE the card so text doesn't touch the edges
             Column(modifier = Modifier.padding(start = 20.dp, top = 20.dp, bottom = 30.dp)) {
@@ -118,7 +125,9 @@ fun RecentHike(){
         colors = CardDefaults.elevatedCardColors(
             containerColor = MaterialTheme.colorScheme.secondaryContainer
         ),
-        modifier = Modifier.fillMaxWidth().padding(bottom = 27.5.dp)
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(bottom = 27.5.dp)
     ) {
         // Padding goes INSIDE the card so text doesn't touch the edges
         Column(modifier = Modifier.padding(start = 20.dp, top = 20.dp, bottom = 30.dp)) {
